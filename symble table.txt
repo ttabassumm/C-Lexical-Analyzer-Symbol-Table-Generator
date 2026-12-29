@@ -1,0 +1,7 @@
+Name            Type       Size   Dimension  Declaration  Usage                Address   
+-------------------------------------------------------------------------------------
+x               int        4      Scalar     2            8                    0x3e8     
+y               float      4      Scalar     3            9                    0x3ec     
+c               char       1      Scalar     4            10                   0x3f0     
+ch              char       5      1D         5            None                 0x3f1     
+matrix          int        24     2D         6            None                 0x3f6     

@@ -1,0 +1,76 @@
+Line 1:
+  #include<stdio.h>    PREPROCESSOR
+
+Line 3:
+  int                  KEYWORD
+  main                 IDENTIFIER
+  (                    SEPARATOR
+  )                    SEPARATOR
+  {                    SEPARATOR
+
+Line 4:
+  int                  KEYWORD
+  x                    IDENTIFIER
+  =                    OPERATOR
+  5                    NUM_LITERAL
+  ;                    SEPARATOR
+
+Line 5:
+  float                KEYWORD
+  y                    IDENTIFIER
+  ;                    SEPARATOR
+
+Line 6:
+  char                 KEYWORD
+  c                    IDENTIFIER
+  =                    OPERATOR
+  'a'                  CHAR_LITERAL
+  ;                    SEPARATOR
+
+Line 7:
+  char                 KEYWORD
+  ch                   IDENTIFIER
+  [                    SEPARATOR
+  5                    NUM_LITERAL
+  ]                    SEPARATOR
+  ;                    SEPARATOR
+
+Line 8:
+  int                  KEYWORD
+  matrix               IDENTIFIER
+  [                    SEPARATOR
+  2                    NUM_LITERAL
+  ]                    SEPARATOR
+  [                    SEPARATOR
+  3                    NUM_LITERAL
+  ]                    SEPARATOR
+  ;                    SEPARATOR
+
+Line 10:
+  x                    IDENTIFIER
+  =                    OPERATOR
+  x                    IDENTIFIER
+  +                    OPERATOR
+  1                    NUM_LITERAL
+  ;                    SEPARATOR
+
+Line 11:
+  y                    IDENTIFIER
+  =                    OPERATOR
+  3.14                 NUM_LITERAL
+  ;                    SEPARATOR
+
+Line 12:
+  c                    IDENTIFIER
+  =                    OPERATOR
+  'b'                  CHAR_LITERAL
+  ;                    SEPARATOR
+
+Line 14:
+  return               KEYWORD
+  0                    NUM_LITERAL
+  ;                    SEPARATOR
+
+Line 15:
+  }                    SEPARATOR
+
